@@ -46,7 +46,7 @@ div[class*="sidebarResizeHandle"] {
   height: 100vh !important;
 }
 
-# Fix incorrect left positioning of forward/backward buttons
+/* Fix incorrect left positioning of forward/backward buttons */
 .bar_3zSH5d {
     justify-content: flex-end;
 }
