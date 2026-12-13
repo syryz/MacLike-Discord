@@ -45,3 +45,8 @@ div[class*="sidebarResizeHandle"] {
   translate: 0 calc(var(--custom-app-top-bar-height) * -1) !important;
   height: 100vh !important;
 }
+
+# Fix incorrect left positioning of forward/backward buttons
+.bar_3zSH5d {
+    justify-content: flex-end;
+}
